@@ -1,17 +1,23 @@
+import { Header } from "@/components/header";
 import { Hero } from "@/components/hero";
-import { FeaturedReview } from "@/components/featured-review";
 import { Services } from "@/components/services";
 import { Projects } from "@/components/projects";
+import { About } from "@/components/about";
+import { Reviews } from "@/components/reviews";
 import { Contact } from "@/components/contact";
+import { Footer } from "@/components/footer";
 
 export default function Home() {
   return (
-    <main className="bg-white text-black min-h-screen font-sans">
+    <main className="bg-[var(--background)] text-[var(--foreground)] min-h-screen font-sans">
+      <Header />
       <Hero />
-      <FeaturedReview />
       <Services />
       <Projects />
+      <About />
+      <Reviews />
       <Contact />
+      <Footer />
     </main>
   );
 }
